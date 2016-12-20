@@ -1,7 +1,7 @@
 Welcome to the one_jeongheejae wiki!
 
 사용 언어
-html
+HTML
 
 팀원 구성
 [이원정](https://one-jeong.github.io/)
